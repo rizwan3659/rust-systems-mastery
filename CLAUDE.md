@@ -166,3 +166,12 @@ Then STOP and wait for the implementation.
 - Cargo workspace root: this folder. Add each week's crate to `members` when it starts.
 - Exercises live in `weekNN-*/src/dayNN_*.rs`; scaffolding has `todo!()` bodies + tests.
 - Benchmarks in `benchmarks/`, DSA in `dsa/`.
+
+## Publishing (public GitHub repo)
+- Remote: https://github.com/rizwan3659/rust-systems-mastery (public, branch `main`).
+- On every END command: update the tracking files, then `git add -A`, commit with a short
+  summary of the day's work, and `git push`. The learner approved this standing rule on
+  2026-12-12. Don't push at other times unless asked.
+- The repo-local git `user.email` is the GitHub noreply address. Keep it that way.
+- Before pushing, check that no salary figures, employer-confidential material or personal
+  email addresses have entered any file.
